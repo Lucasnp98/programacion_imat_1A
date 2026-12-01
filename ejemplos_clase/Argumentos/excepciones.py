@@ -1,0 +1,2 @@
+class ErrorPrueba(Exception):
+    pass
